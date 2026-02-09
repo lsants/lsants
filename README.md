@@ -4,7 +4,7 @@
 
 Me chamo Leonardo Santos, tenho 20 anos e moro no estado de São Paulo. Sou desenvolvedor backend com interesse em arquitetura, integração de sistemas e construção de soluções confiáveis.  Possuo formação técnica em Eletrônica, concluída na ETEC Aristóteles Ferreira, e atualmente curso Engenharia de Software na UNICSUL.
 
-Sou apaixonado por tecnologia, design gráfico, jogos e filmes. Profissionalmente gosto de trabalhar próximo da regra de negócio, transformando problemas em soluções escaláveise robustas.
+Sou apaixonado por tecnologia, design gráfico, jogos e filmes. Profissionalmente gosto de trabalhar próximo da regra de negócio, transformando problemas em soluções escaláveis e robustas.
 
 Atualmente trabalho como Desenvolvedor T-SQL, focado no desenvolvimento e integração de soluções baseadas em banco de dados, ETL, APIs e payloads, viabilizando fluxos de comunicação entre plataformas de e-commerce e grandes clientes do setor farmacêutico.
 
